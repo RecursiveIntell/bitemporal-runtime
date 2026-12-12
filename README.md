@@ -1,5 +1,9 @@
 # bitemporal-runtime
 
+> **Source snapshot** · [Active development and releases](https://github.com/RecursiveIntell/Libraries/tree/main/bitemporal-runtime) · [Report an issue](https://github.com/RecursiveIntell/Libraries/issues)
+>
+> Use the workspace for the optional SQLite store and JSON schemas. This snapshot includes a different receipt digest calculation. Keep its reader for data created with that calculation.
+
 Bitemporal truth primitives for append-supersede temporal data.
 
 `bitemporal-runtime` separates `valid_time` from `recorded_time` and provides append-supersede operations, as-of queries, and supersession receipts.
